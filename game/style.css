@@ -1,0 +1,11 @@
+/* Emberline Air Mail — page shell. The game itself is drawn on the canvas in game.js. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #160f1e; color: #f2e3d5;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+#wrap { min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 8px; padding: 10px;
+  background: radial-gradient(1200px 620px at 50% 0%, #3a1f3d 0%, #160f1e 62%); }
+#cv { width: min(1280px, 98vw); height: auto; aspect-ratio: 16 / 9; display: block;
+  border: 2px solid #6b3a4a; border-radius: 10px; box-shadow: 0 18px 60px rgba(0,0,0,.6);
+  background: #241631; }
+#hint { font-size: 13px; letter-spacing: .04em; color: #c9a68f; text-align: center; }
